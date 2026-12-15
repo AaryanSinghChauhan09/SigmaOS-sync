@@ -18,7 +18,7 @@ name = "sync"
 path = "src/main.rs"
 
 [dependencies]
-rustix = { version = "1", features = ["fs"] }
+libc = "0.2"
 
 [dev-dependencies]
 pretty_assertions = "1.4"
