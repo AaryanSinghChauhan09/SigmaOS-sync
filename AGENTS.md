@@ -24,3 +24,7 @@ cargo fmt --check
 ## Component notes
 
 - sync(1)-compatible filesystem operation
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-sync-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
