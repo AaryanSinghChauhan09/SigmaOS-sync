@@ -1,6 +1,6 @@
 ---
 name: sigmaos-sync-maintenance
-description: Maintain SigmaOS-sync (system): sync(1)-compatible filesystem operation
+description: "Maintain SigmaOS-sync (system): sync(1)-compatible filesystem operation"
 ---
 
 # SigmaOS-sync Maintenance & Parity Skill
