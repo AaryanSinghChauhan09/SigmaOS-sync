@@ -4,7 +4,7 @@ sync(1)-compatible filesystem operation
 
 ## Overview
 
-`SigmaOS-sync` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-sync` — sync(1)-compatible filesystem operation. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
