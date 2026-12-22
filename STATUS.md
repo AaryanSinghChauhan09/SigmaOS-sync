@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  sync
+- Provides:  `sync`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
